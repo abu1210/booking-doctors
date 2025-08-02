@@ -1,0 +1,78 @@
+h1{
+    color: darkblue;
+    background-color:lightskyblue;
+    text-align: center;
+    border: 3px solid red ;
+    border-radius: 20px;
+}
+
+h3{
+    color: green;
+}
+
+
+i{
+    color: red;
+}
+
+h2{
+    text-align: center;
+    
+}
+
+.two{
+    display: block;
+}
+
+
+
+h4{
+    color: rgba(0, 67, 0, 0.847);
+}
+
+.ten{
+    display: block;
+}
+
+button{
+    width: 200px;
+    background-color: rgba(90, 133, 180, 0.737);
+    color: white;
+   
+}
+
+.zero{
+    text-align: center;
+    
+}
+
+.fife{
+    display: block;
+}
+
+.green{
+    background-color: green;
+    color: white;
+}
+
+.black{
+    background-color: black;
+    color: white;
+    
+}
+
+.red{
+    background-color: red;
+    color: white;
+    
+}
+
+.blue{
+    background-color: blue;
+    color: white;
+}
+
+table{
+    width: 900px;
+    text-align: center;
+}
